@@ -25,4 +25,7 @@ Microsoft Open Source, Matt McFarland, Rob Emanuele, Dan Morris, & Tom Augspurge
 
 Earth Resources Observation and Science (EROS) Center. (2020). Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2 [dataset]. U.S. Geological Survey. https://doi.org/10.5066/P9OGBGM6.
 
+U.S. Census Bureau. (2026). TIGER/Line shapefiles: Urban areas [Data set]. U.S. Department of Commerce. https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html#form-dropdown-790442341
+
+Galaz García, C. (2026, October 2). EDS 220 - Working with environmental datasets. University of California, Santa Barbara, Master of Environmental Data Science. https://meds-eds-220.github.io/MEDS-eds-220-course/
 
